@@ -2,7 +2,7 @@
 
 > Milk, liquorice and mint, sorbet tones on milk, with rose kept for what is wrong. Sorbet Day at noon.
 
-Pop!_OS 24.04 on the COSMIC desktop, one palette carried through the whole
+Pop!_OS 26.04 on the COSMIC desktop, one palette carried through the whole
 machine: desktop, terminal, shell, editor, browser. This note is the rice
 describing itself, written in Markdown and rendered by **Postilla**.
 
